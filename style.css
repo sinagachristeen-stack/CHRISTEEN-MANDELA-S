@@ -1,0 +1,460 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+/* Header Bersih Menyamping (Flexbox) */
+header {
+    background-color: #ffffff;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 20px;
+    color: #1B365D;
+    letter-spacing: 0.5px;
+}
+
+nav a {
+    color: #334155;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #D9534F;
+}
+
+/* Hero Banner 2 Kolom (Persis Contoh Gambar) */
+.hero-banner {
+    background-color: #eef3f9;
+    margin: 25px 5%;
+    padding: 40px 50px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero-teks {
+    flex: 1;
+}
+
+.badge-promo {
+    display: inline-block;
+    background-color: #fee2e2;
+    color: #D9534F;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.hero-teks h2 {
+    font-size: 32px;
+    color: #1B365D;
+    margin: 0 0 15px;
+    line-height: 1.25;
+}
+
+.hero-teks p {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.btn-hero {
+    display: inline-block;
+    background-color: #1B365D;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-hero:hover {
+    background-color: #D9534F;
+}
+
+.hero-gambar {
+    flex: 1;
+    text-align: right;
+}
+
+.hero-gambar img {
+    width: 100%;
+    max-width: 460px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Kategori Model Pill Bulat (Seperti Shopcart) */
+#kategori {
+    padding: 15px 5%;
+    text-align: center;
+}
+
+#kategori h2 {
+    font-size: 20px;
+    color: #1B365D;
+    margin-bottom: 15px;
+}
+
+#kategori ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#kategori li {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #1B365D;
+    border: 1px solid #cbd5e1;
+    padding: 9px 22px;
+    margin: 5px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#kategori li:hover {
+    background-color: #1B365D;
+    color: #ffffff;
+    border-color: #1B365D;
+}
+
+/* Section Produk + Pencarian & Filter */
+#produk {
+    padding: 30px 5%;
+}
+
+.header-produk {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.header-produk h2 {
+    margin: 0;
+    color: #1B365D;
+    font-size: 24px;
+}
+
+.fitur-produk {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.fitur-produk input,
+.fitur-produk select {
+    padding: 10px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #ffffff;
+    min-width: 210px;
+}
+
+/* Grid Kartu Produk Modern (4 Kolom seperti Gambar) */
+.daftar-produk {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.produk {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.3s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.produk:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.produk img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: #f1f5f9;
+}
+
+.produk .tag-kategori {
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #64748b;
+    font-weight: bold;
+    margin: 12px 0 4px;
+    letter-spacing: 0.5px;
+}
+
+.produk h3 {
+    margin: 0 0 6px;
+    font-size: 17px;
+    color: #0f172a;
+}
+
+.produk .deskripsi {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0 0 12px;
+}
+
+.produk .harga {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1B365D;
+    margin: 0 0 15px;
+}
+
+.produk button {
+    width: 100%;
+    background-color: #1B365D;
+    color: #ffffff;
+    border: none;
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.produk button:hover {
+    background-color: #D9534F;
+}
+
+/* Keranjang, Checkout & Ringkasan Pesanan */
+.keranjang,
+.checkout,
+.ringkasan-pesanan {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.keranjang h2,
+.checkout h2,
+.ringkasan-pesanan h2 {
+    color: #1B365D;
+    margin-top: 0;
+}
+
+.item-keranjang {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px 0;
+    gap: 10px;
+}
+
+.item-keranjang button {
+    padding: 6px 12px;
+    margin-left: 4px;
+    background-color: #1B365D;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.item-keranjang button:hover {
+    background-color: #D9534F;
+}
+
+.total-box {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 2px solid #e2e8f0;
+    text-align: right;
+    color: #1B365D;
+}
+
+.checkout form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.checkout label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.checkout input,
+.checkout textarea,
+.checkout select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.checkout textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.checkout button,
+.ringkasan-pesanan button {
+    padding: 13px;
+    background-color: #D9534F;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: 0.3s;
+}
+
+.checkout button:hover,
+.ringkasan-pesanan button:hover {
+    background-color: #1B365D;
+}
+
+.ringkasan-pesanan {
+    background-color: #eef3f9;
+    border: 2px solid #1B365D;
+}
+
+/* Info Box (Promo, Tentang, Kontak) */
+.info-box {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 25px 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #e2e8f0;
+}
+
+.info-box h2 {
+    color: #1B365D;
+    margin-top: 0;
+}
+
+.info-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.info-box li {
+    margin: 8px 0;
+}
+
+/* Footer */
+footer {
+    background-color: #1B365D;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* Responsif Tablet */
+@media screen and (max-width: 768px) {
+    .hero-banner {
+        flex-direction: column;
+        padding: 30px 25px;
+        text-align: center;
+    }
+
+    .hero-gambar {
+        text-align: center;
+    }
+
+    .daftar-produk {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav a {
+        margin: 0 10px;
+    }
+}
+
+/* Responsif Smartphone */
+@media screen and (max-width: 480px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .daftar-produk {
+        grid-template-columns: 1fr;
+    }
+
+    .fitur-produk,
+    .fitur-produk input,
+    .fitur-produk select {
+        width: 100%;
+    }
+}
